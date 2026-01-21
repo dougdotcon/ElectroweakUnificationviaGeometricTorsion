@@ -24,7 +24,7 @@ $$ \sin^2 \theta_W = \frac{3}{13} $$
 
 We scanned various geometric ratios (`simulation/torsion_angle.py`) to match the observed CODATA value ($\sin^2 \theta_W = 0.23122$).
 
-![Geometric Search](../analysis/weinberg_geometric_search.png)
+![Geometric Search](weinberg_geometric_search.png)
 
 ### The Match
 
@@ -48,5 +48,6 @@ Radiative corrections ($\sim 0.0004$) account for the tiny deviation standard mo
 
 ## Files
 
-- `simulation/`: Python scripts.
+* `simulation/`: Python scripts.
+
 * `docs/`: Theory papers.
